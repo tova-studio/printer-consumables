@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "source": "tova-explore",
+  "generatedAt": "2026-12-08T23:40:25.517Z",
+  "slug": "printerconsumables",
+  "name": "Printer Consumables",
+  "city": "Christchurch",
+  "industry": {
+    "label": "Printers & copy shops",
+    "niche": "printers & copy shops",
+    "group": "Other services"
+  },
+  "contact": {
+    "phone": "+64800114050",
+    "email": "contact@printerconsumables.co.nz",
+    "address": "1 Nautilus Place, Christchurch"
+  },
+  "social": {},
+  "about": {
+    "overview": "This domain name has been registered with Gandi.net. It is currently parked by the owner.",
+    "tagline": "This domain name has been registered with Gandi.net"
+  },
+  "before": {
+    "url": "http://printerconsumables.co.nz/",
+    "domain": "printerconsumables.co.nz",
+    "finalUrl": "http://printerconsumables.co.nz/",
+    "title": "printerconsumables.co.nz",
+    "pages": 1,
+    "score": 41,
+    "assessedAt": "2026-12-08T11:30:06.515Z",
+    "issues": [
+      {
+        "id": "no-https",
+        "title": "Not served over HTTPS",
+        "evidence": "Final URL is http://printerconsumables.co.nz/. Browsers label this site \"Not secure\"."
+      },
+      {
+        "id": "no-contact-path",
+        "title": "No easy way to get in touch",
+        "evidence": "No tap-to-call link and no enquiry form on the homepage."
+      },
+      {
+        "id": "no-schema",
+        "title": "No local-business search markup",
+        "evidence": "No structured data, so Google has less to show for the business."
+      }
+    ],
+    "screenshot": "screenshots/before-desktop.jpg"
+  },
+  "ours": {
+    "pagesUrl": "https://tova-studio.github.io/printer-consumables/",
+    "repoUrl": "https://github.com/tova-studio/printer-consumables",
+    "generator": "claude",
+    "screenshot": "screenshots/after-desktop.jpg",
+    "publishedAt": "2026-12-08T23:40:25.517Z"
+  }
+}
